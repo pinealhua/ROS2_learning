@@ -11,6 +11,9 @@ find_package(rclcpp REQUIRED)
 find_package(std_msgs REQUIRED)
 find_package(std_srvs REQUIRED)
 find_package(example_interfaces REQUIRED)
+find_package(rclcpp_action REQUIRED)
+find_package(turtlesim REQUIRED)
+
 
 add_executable(status_publisher src/status_publisher.cpp)
 
@@ -40,6 +43,15 @@ ament_target_dependencies(
   std_msgs
 )
 
+add_executable(rotate_client src/rotate_client.cpp)
+ament_target_dependencies(
+  rotate_client
+  rclcpp
+  rclcpp_action
+  turtlesim
+)
+
+
 install(
   TARGETS 
     status_publisher
@@ -48,6 +60,7 @@ install(
     trigger_server
     add_server
     add_client
+    rotate_client
   DESTINATION lib/${PROJECT_NAME}
 )
 

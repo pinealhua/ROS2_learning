@@ -37,7 +37,7 @@ int main(int argc, char * argv[])
     // 创建 Request 并填写数据
     auto request = std::make_shared<AddTwoInts::Request>();
 
-    request->a = 3;
+    request->a = 8;
     request->b = 5;
 
     // 发送请求
