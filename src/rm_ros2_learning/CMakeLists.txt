@@ -59,6 +59,11 @@ ament_target_dependencies(
   turtlesim
 )
 
+add_executable(parameter_demo src/parameter_demo.cpp)
+ament_target_dependencies(
+  parameter_demo
+  rclcpp
+)
 
 install(
   TARGETS 
@@ -70,6 +75,7 @@ install(
     add_client
     rotate_client
     rotate_server
+    parameter_demo
   DESTINATION lib/${PROJECT_NAME}
 )
 

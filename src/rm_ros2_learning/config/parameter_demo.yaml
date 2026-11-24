@@ -1,0 +1,13 @@
+/parameter_demo:
+  ros__parameters:
+    enable_navigation: true
+    max_speed: 1.5
+    qos_overrides:
+      /parameter_events:
+        publisher:
+          depth: 1000
+          durability: volatile
+          history: keep_last
+          reliability: reliable
+    use_sim_time: false
+
