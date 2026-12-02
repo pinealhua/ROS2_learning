@@ -12,3 +12,7 @@ log/
 
 # Temporary files
 *~
+
+# TF2 generated files
+frames*.pdf
+frames*.gv
